@@ -83,10 +83,10 @@ function addstudent() {
         errorBox.innerText="";
         
         let name =nameInput.value;
-        let g1 =Number(grade1Input.value);
-        let g2 = Number(grade2Input.value);
-        let g3 =Number(grade3Input.value);
-        let att =Number(attendanceInput.value);
+        let g1 =grade1Input.value;
+        let g2 = grade2Input.value;
+        let g3 =grade3Input.value;
+        let att =attendanceInput.value;
         let newstudent = new students(name,g1,g2,g3,att);
 studentlist.push(newstudent);
 
